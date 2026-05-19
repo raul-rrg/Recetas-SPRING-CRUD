@@ -1,0 +1,295 @@
+/* ===== ROOT ===== */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #F0F2F5;
+}
+
+/* ===== HEADER ===== */
+.header {
+    -fx-background-color: #1A237E;
+    -fx-padding: 14 24;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 8, 0, 0, 3);
+}
+
+.btn-close {
+    -fx-background-color: #9E2020;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 11;
+    -fx-background-radius: 50;
+    -fx-min-width: 22;
+    -fx-min-height: 22;
+    -fx-max-width: 22;
+    -fx-max-height: 22;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+
+.btn-close:hover {
+    -fx-background-color: #7B1515;
+}
+
+.header-title {
+    -fx-font-size: 18;
+    -fx-font-weight: normal;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 2, 0, 0, 1);
+}
+
+/* ===== TABS ===== */
+.tab-pane > .tab-header-area > .tab-header-background {
+    -fx-background-color: white;
+    -fx-border-color: #E0E0E0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.tab-pane > .tab-header-area .tab {
+    -fx-background-color: white;
+    -fx-padding: 10 22;
+    -fx-border-color: transparent;
+}
+
+.tab-pane > .tab-header-area .tab:selected {
+    -fx-background-color: #E8EAF6;
+}
+
+.tab-pane > .tab-header-area .tab .tab-label {
+    -fx-font-size: 13;
+    -fx-text-fill: #78909C;
+}
+
+.tab-pane > .tab-header-area .tab:selected .tab-label {
+    -fx-text-fill: #1976D2;
+    -fx-font-weight: bold;
+}
+
+/* ===== FORM TAB ===== */
+.form-scroll {
+    -fx-background-color: transparent;
+    -fx-background: #F0F2F5;
+}
+
+.form-title {
+    -fx-font-size: 17;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1976D2;
+    -fx-padding: 0 0 5 0;
+}
+
+.form-card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #E8EAF6;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 10, 0, 0, 3);
+    -fx-padding: 24;
+}
+
+.field-label {
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+    -fx-text-fill: #546E7A;
+}
+
+.text-field, .text-area {
+    -fx-background-color: #FAFAFA;
+    -fx-border-color: #CFD8DC;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 12;
+    -fx-font-size: 13;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #1976D2;
+    -fx-background-color: white;
+}
+
+.combo-box-base {
+    -fx-background-color: #CFD8DC, #FAFAFA;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+    -fx-font-size: 13;
+}
+
+.combo-box-base:focused {
+    -fx-background-color: #1976D2, white;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+}
+
+.combo-box-base > .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 6 10;
+    -fx-font-size: 13;
+    -fx-text-fill: #37474F;
+}
+
+.combo-box-base > .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.combo-box-base > .arrow-button > .arrow {
+    -fx-background-color: #78909C;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: white;
+    -fx-border-color: #CFD8DC;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 8, 0, 0, 3);
+}
+
+.combo-box-popup .list-view .list-cell {
+    -fx-padding: 8 12;
+    -fx-font-size: 13;
+    -fx-text-fill: #37474F;
+    -fx-background-color: white;
+}
+
+.combo-box-popup .list-view .list-cell:filled:hover {
+    -fx-background-color: #E3F2FD;
+    -fx-text-fill: #1976D2;
+}
+
+.combo-box-popup .list-view .list-cell:filled:selected {
+    -fx-background-color: #BBDEFB;
+    -fx-text-fill: #1565C0;
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+    -fx-background-color: #1976D2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13;
+    -fx-padding: 10 22;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(26,35,126,0.3), 6, 0, 0, 2);
+}
+
+.btn-primary:hover {
+    -fx-background-color: #283593;
+}
+
+.btn-danger {
+    -fx-background-color: #FFEBEE;
+    -fx-text-fill: #C62828;
+    -fx-font-size: 13;
+    -fx-padding: 10 22;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-border-color: #FFCDD2;
+    -fx-border-width: 1;
+    -fx-border-radius: 6;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #FFCDD2;
+}
+
+.btn-secondary {
+    -fx-background-color: #ECEFF1;
+    -fx-text-fill: #546E7A;
+    -fx-font-size: 13;
+    -fx-padding: 10 22;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #CFD8DC;
+}
+
+.btn-refresh {
+    -fx-background-color: #E8EAF6;
+    -fx-text-fill: #1976D2;
+    -fx-font-size: 12;
+    -fx-padding: 7 14;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-refresh:hover {
+    -fx-background-color: #C5CAE9;
+}
+
+/* ===== LIST TAB ===== */
+.section-title {
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1976D2;
+}
+
+/* ===== TABLE ===== */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #E8EAF6;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.07), 8, 0, 0, 2);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #F5F7FF;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-font-size: 12;
+    -fx-text-fill: #455A64;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #FAFBFF;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #E8EAF6;
+}
+
+/* ===== STATUS BAR ===== */
+.status-bar {
+    -fx-font-size: 12;
+    -fx-padding: 6 16;
+    -fx-min-height: 28;
+}
+
+.status-ok {
+    -fx-background-color: #E8F5E9;
+    -fx-text-fill: #2E7D32;
+}
+
+.status-error {
+    -fx-background-color: #FFEBEE;
+    -fx-text-fill: #C62828;
+}
+
+/* ===== ROW ACTION BUTTONS ===== */
+.btn-edit {
+    -fx-background-color: #E3F2FD;
+    -fx-text-fill: #1565C0;
+    -fx-background-radius: 5;
+    -fx-padding: 5 10;
+    -fx-font-size: 12;
+    -fx-cursor: hand;
+}
+
+.btn-edit:hover {
+    -fx-background-color: #BBDEFB;
+}
+
+.btn-delete {
+    -fx-background-color: #FFEBEE;
+    -fx-text-fill: #C62828;
+    -fx-background-radius: 5;
+    -fx-padding: 5 10;
+    -fx-font-size: 12;
+    -fx-cursor: hand;
+}
+
+.btn-delete:hover {
+    -fx-background-color: #FFCDD2;
+}

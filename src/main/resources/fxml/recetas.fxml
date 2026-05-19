@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.raul.recetas.javafx.RecetaController"
+            stylesheets="@../css/styles.css">
+
+    <!-- HEADER -->
+    <top>
+        <HBox styleClass="header" alignment="CENTER_LEFT" spacing="15">
+            <Label text="🍳  Gestor de Recetas" styleClass="header-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button fx:id="btnCerrar" onAction="#cerrarAplicacion" styleClass="btn-close"/>
+        </HBox>
+    </top>
+
+    <!-- BARRA DE ESTADO -->
+    <bottom>
+        <Label fx:id="lblEstado" styleClass="status-bar" maxWidth="Infinity"/>
+    </bottom>
+
+    <!-- TABS -->
+    <center>
+        <TabPane fx:id="tabPane" tabClosingPolicy="UNAVAILABLE">
+
+            <!-- TAB 1: FORMULARIO -->
+            <Tab fx:id="tabFormulario" text=" Nueva Receta ">
+                <ScrollPane fitToWidth="true" styleClass="form-scroll">
+                    <VBox alignment="TOP_CENTER" spacing="16" style="-fx-padding: 30 40;">
+
+                        <Label fx:id="lblTituloForm" text="Nueva Receta" styleClass="form-title"/>
+
+                        <VBox styleClass="form-card" maxWidth="680">
+                            <VBox spacing="16">
+
+                                <VBox spacing="5">
+                                    <Label text="Nombre" styleClass="field-label"/>
+                                    <TextField fx:id="txtNombre" promptText="Ej: Tortilla española"/>
+                                </VBox>
+
+                                <VBox spacing="5">
+                                    <Label text="Descripción" styleClass="field-label"/>
+                                    <TextArea fx:id="txtDescripcion" promptText="Describe la receta..."
+                                              prefRowCount="3" wrapText="true"/>
+                                </VBox>
+
+                                <VBox spacing="5">
+                                    <Label text="Ingredientes (separados por coma)" styleClass="field-label"/>
+                                    <TextField fx:id="txtIngredientes" promptText="Ej: harina, azúcar, huevos"/>
+                                </VBox>
+
+                                <HBox spacing="15">
+                                    <VBox spacing="5" HBox.hgrow="ALWAYS">
+                                        <Label text="Categoría" styleClass="field-label"/>
+                                        <ComboBox fx:id="cmbCategoria" maxWidth="Infinity"/>
+                                    </VBox>
+                                    <VBox spacing="5" HBox.hgrow="ALWAYS">
+                                        <Label text="Dificultad" styleClass="field-label"/>
+                                        <ComboBox fx:id="cmbDificultad" maxWidth="Infinity"/>
+                                    </VBox>
+                                    <VBox spacing="5" prefWidth="130">
+                                        <Label text="Tiempo (min)" styleClass="field-label"/>
+                                        <TextField fx:id="txtTiempo" promptText="30"/>
+                                    </VBox>
+                                </HBox>
+
+                            </VBox>
+                        </VBox>
+
+                        <HBox spacing="10" alignment="CENTER_LEFT" maxWidth="680">
+                            <Button fx:id="btnCancelar" text=" Cancelar" onAction="#cancelarEdicion"
+                                    styleClass="btn-danger" visible="false" managed="false"/>
+                            <Region HBox.hgrow="ALWAYS"/>
+                            <Button fx:id="btnLimpiar" text=" Limpiar" onAction="#limpiarFormulario" styleClass="btn-secondary"/>
+                            <Button fx:id="btnGuardar" text=" Guardar" onAction="#guardarReceta" styleClass="btn-primary"/>
+                        </HBox>
+
+                    </VBox>
+                </ScrollPane>
+            </Tab>
+
+            <!-- TAB 2: LISTADO -->
+            <Tab fx:id="tabListado" text=" Mis Recetas ">
+                <VBox spacing="14" style="-fx-padding: 20;">
+
+                    <HBox alignment="CENTER_LEFT">
+                        <Label text="Todas las recetas" styleClass="section-title"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Button fx:id="btnActualizar" text=" Actualizar" onAction="#cargarRecetas" styleClass="btn-refresh"/>
+                    </HBox>
+
+                    <TableView fx:id="tablaRecetas" VBox.vgrow="ALWAYS">
+                        <placeholder><Label text="No hay recetas registradas"/></placeholder>
+                        <columns>
+                            <TableColumn fx:id="colNombre"    text="Nombre"       prefWidth="220"/>
+                            <TableColumn fx:id="colCategoria" text="Categoría"    prefWidth="110"/>
+                            <TableColumn fx:id="colDificultad" text="Dificultad"  prefWidth="100"/>
+                            <TableColumn fx:id="colTiempo"    text="Tiempo (min)" prefWidth="100"/>
+                            <TableColumn fx:id="colAcciones"  text="Acciones"     prefWidth="130"/>
+                        </columns>
+                    </TableView>
+
+                </VBox>
+            </Tab>
+
+        </TabPane>
+    </center>
+
+</BorderPane>
